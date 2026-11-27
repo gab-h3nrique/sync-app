@@ -1,0 +1,10 @@
+services:
+  sync_front:
+    build:
+      context: .
+      args:
+        VITE_APP_URL_API: ${VITE_APP_URL_API:-}
+    container_name: sync-front
+    restart: unless-stopped
+    ports:
+      - "3001:80"
