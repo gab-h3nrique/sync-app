@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+html {
+    font-family: var(--font-sans);
+}
+
+.maxwidth {
+    max-width: 1080px;
+}
+
+
+.bold {
+    font-weight: bold;
+}
+.normal {
+    font-weight: normal;
+}
+.light {
+    font-weight: lighter;
+}
+
+.tittle {
+    font-size: 24px;
+    font-weight: bold;
+}
+.subtittle {
+    font-size: 18px;
+    font-weight: bold;
+}
+.text {
+    font-size: 14px;
+    font-weight: normal;
+}
+.legend {
+    font-size: 10px;
+    font-weight: normal;
+}
+
+.skeleton {
+    
+}
+
+.truncate-2 {
+
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+
+}
+
+.truncate-3 {
+
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    overflow: hidden;
+
+}

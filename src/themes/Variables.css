@@ -1,0 +1,169 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+
+:root {
+
+    --font-sans: "Inter", sans-serif;
+    --font-display: "Sora", sans-serif;
+
+    --background-1: #131211;
+    --background-2: #181716;
+    --background-3: #dedede;
+
+    --text-1: #dcd1c5;
+    --text-2: #b3aaa0;
+    --text-3: #131211;
+
+    --color-1: rgb(255, 94, 0);
+    --color-2: blue;
+    --color-3: black;
+
+    --border-1: #33302d;
+    --border-2: #433f3b;
+    --border-color-1: rgb(255, 94, 0);
+
+    --indicator-1: var(--color-green-500, #00ca50);
+    --indicator-2: var(--color-yellow-500, #eec808);
+    --indicator-3: var(--color-red-500, #c50000);
+    --indicator-4: var(--color-blue-500, #004dc9);
+
+}
+
+.border-1 {
+    border: 1px solid var(--border-1);
+}
+
+.border-2 {
+    border: 1px solid var(--border-2);
+}
+
+.border-color-1 {
+    border: 1px solid var(--border-color-1);
+}
+
+.background-1 {
+    background: var(--background-1);
+}
+.background-2 {
+    background: var(--background-2);
+}
+.background-3 {
+    background: var(--background-3);
+}
+
+.background-color-1 {
+    background-color: var(--color-1);
+}
+.background-color-2 {
+    background-color: var(--color-2);
+}
+.background-color-3 {
+    background-color: var(--color-3);
+}
+
+.text-1 {
+    color: var(--text-1);
+}
+.text-2 {
+    color: var(--text-2);
+}
+.text-3 {
+    color: var(--text-3);
+}
+
+.text-color-1 {
+    color: var(--color-1);
+}
+.text-color-2 {
+    color: var(--color-2);
+}
+.text-color-3 {
+    color: var(--color-3);
+}
+
+.text-indicator-1 {
+    color: var(--indicator-1);
+}
+.text-indicator-2 {
+    color: var(--indicator-2);
+}
+.text-indicator-3 {
+    color: var(--indicator-3);
+}
+.text-indicator-4 {
+    color: var(--indicator-4);
+}
+
+.fill-1 {
+    fill: var(--text-1);
+}
+.fill-2 {
+    fill: var(--text-2);
+}
+.fill-3 {
+    fill: var(--text-3);
+}
+
+.fill-color-1 {
+    fill: var(--color-1);
+}
+.fill-color-2 {
+    fill: var(--color-2);
+}
+.fill-color-3 {
+    fill: var(--color-3);
+}
+
+.background-indicator-1 {
+    background-color: var(--indicator-1);
+}
+.background-indicator-2 {
+    background-color: var(--indicator-2);
+}
+.background-indicator-3 {
+    background-color: var(--indicator-3);
+}
+.background-indicator-4 {
+    background-color: var(--indicator-4);
+}
+
+.text-indicator-1 {
+    color: var(--indicator-1);
+}
+.text-indicator-2 {
+    color: var(--indicator-2);
+}
+.text-indicator-3 {
+    color: var(--indicator-3);
+}
+.text-indicator-4 {
+    color: var(--indicator-4);
+}
+
+.border-indicator-1 {
+    border-color: var(--indicator-1);
+}
+.border-indicator-2 {
+    border-color: var(--indicator-2);
+}
+.border-indicator-3 {
+    border-color: var(--indicator-3);
+}
+.border-indicator-4 {
+    border-color: var(--indicator-4);
+}
+
+.fill-indicator-1 {
+    fill: var(--indicator-1);
+}
+.fill-indicator-2 {
+    fill: var(--indicator-2);
+}
+.fill-indicator-3 {
+    fill: var(--indicator-3);
+}
+.fill-indicator-4 {
+    fill: var(--indicator-4);
+}
