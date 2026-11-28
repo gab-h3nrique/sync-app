@@ -100,7 +100,9 @@ export default function ProjectDetailPage() {
 
   const [ logs, setLogs ] = useState<SyncLogEntry[]>([])
 
-  const webhookUrl = `${Http.base}api/webhook/${numericId}?token=SEU_ACCESS_TOKEN`
+  const [ webhookToken, setWebhookToken ] = useState('')
+
+  const webhookUrl = `${Http.base}api/webhook/${numericId}?token=${webhookToken || 'SEU_ACCESS_TOKEN'}`
 
   async function handleCopyWebhook() {
 
@@ -128,7 +130,16 @@ export default function ProjectDetailPage() {
 
         setLoading(true)
 
-        const { success, data, message } = await Http.get('api/project', { id: numericId })
+        const [ projectRes, tokenRes ] = await Promise.all([
+
+          Http.get('api/project', { id: numericId }),
+          Http.get('api/webhook/token')
+
+        ])
+
+        const { success, data, message } = projectRes
+
+        if (tokenRes?.success && tokenRes?.data?.token) setWebhookToken(String(tokenRes.data.token))
 
         if (!success || !data) {
 

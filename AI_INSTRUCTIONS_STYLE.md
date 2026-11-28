@@ -59,7 +59,13 @@ const [ loading, setLoading ] = useState(false)
 - **Telas React (`.tsx` em `screens/` / `app/`)**: 2 espaços de indentação.
 - **Componentes base (`components/`), `utils/`, `core/` e Backend (`controllers/`, `models/`, `services/`, `routes`)**: 4 espaços de indentação (ou siga a indentação já usada no arquivo).
 - Evite `;` ao final das linhas quando o repositório não utilizar.
-- Em JSX, prefira blocos respirados e props curtas na mesma linha quando mantiver boa legibilidade.
+- Em JSX, escreva props de componentes (`<Button>`, `<Input>`, `<XItem>`, `<XModal>`) na mesma linha (ex.: `<Button type="3" icon="plus" onClick={handleAdd}>Adicionar</Button>`), evitando quebrar cada prop em uma linha.
+
+### 2.6 Componentização Obrigatória (Frontend)
+- **Estrutura padrão de tela**: `<Page><NavBar/><Content tittle="...">...</Content><TabBar/></Page>`.
+- **Modais e Actions**: NUNCA monte `<Modal>` ou `<Action>` inline dentro de uma tela; sempre extraia para `components/modals/` (`<XModal value={...} isOpen={...} onClose={...} onChange={(data) => ...} />`), mesmo que usado em uma única tela.
+- **Itens de Lista + Skeleton**: NUNCA monte cards/linhas de `.map(...)` inline na tela; extraia para `components/items/` (`<XItem value={item} />`) com suporte a `skeleton` realista (`.skeleton`).
+- **Requests & Atualização Local**: use `try/catch/finally` + guard de `loading` + destructuring `{ success, data, total, message }` + `toast`. No `onChange` dos modais, atualize o item direto no array local quando possível para evitar refetch completo.
 
 ### 2.5 Padrão Factory (`utils/`, `models/`, `controllers/`, `services/`, `adapters/`)
 Módulos utilitários, models, controllers, services e adapters devem seguir o padrão `function factory() { return { ... } }`:
